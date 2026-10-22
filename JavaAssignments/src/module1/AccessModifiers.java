@@ -1,3 +1,5 @@
+package module1;
+
 class Student {
     public String name = "Bhavya";
     private int age = 20;
